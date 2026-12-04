@@ -22,6 +22,7 @@ Hanoi University of Science and Technology (HUST)
 Hanoi University of Science and Technology (HUST)
 - B.E. in Software Engineering (2016 – 2021)
 - Valedictorian — CPA: 3.75
+- Best Graduation Thesis
 ```
 
 ### 📚 Publications

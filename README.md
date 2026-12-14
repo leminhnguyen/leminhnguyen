@@ -3,10 +3,8 @@
 ### About Me 👋
 
 ```
-Lead the voice team at MAD, building voice agents for ride-hailing, insurance and consumer goods, 
-with partners such as Grab and Unilever. I'm also Sub-Lead of a 10-person team at Viettel Cyber Security, 
-bringing LLM agents into security operations. Earlier, I built the Vietnamese TTS engine behind Vbee (1M+ customers). 
-These days I focus on agent systems that hold up in production.
+AI Voice Tech Lead @ MAD · Senior AI Engineer @ Viettel Cyber Security.
+Voice agents for Insurance and Ride-hailing partners, LLM agents for security operations, Vietnamese TTS (1M+ users).
 ```
 
 ### 🎓 Education

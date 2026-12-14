@@ -3,7 +3,7 @@
 ### About Me 👋
 
 ```
-AI Voice Tech Lead @ MAD · Senior AI Engineer @ Viettel Cyber Security.
+AI Voice Tech Lead @ MAD · AI Sub Lead @ Viettel Cyber Security.
 Voice agents for Insurance and Ride-hailing partners, LLM agents for security operations, Vietnamese TTS (1M+ users).
 ```
 
